@@ -25,7 +25,7 @@ Robot Models
 PyLIS supports the following robot models. Other models can be used if
 they are described in URDF (the robot model format).
 
-### Toyota HSR by Toyota Research Institute
+### Toyota HSR
 
 HSR is a real robot created by Toyota Research Institute (TRI) and is
 equipped with wheels, cameras, and an arm. As a model for simulating it
