@@ -249,13 +249,11 @@ MLP model (MlpPolicy).
 
     -   Load file name (load\_file)
 
-        -   Initial values for the weights of the neural network
-                > model are set from the file.
+        -   Initial values for the weights of the neural network model are set from the file.
 
     -   Save file name (save\_file)
 
-        -   The weights of the neural network model learning are
-                > saved to the file.
+        -   The weights of the neural network model learning are saved to the file.
 
     -   Tensorboard log file name (tensorboard\_log)
 
@@ -285,9 +283,9 @@ MLP model (MlpPolicy).
 
         -   To start the Tensorboard server, execute the following command:
 
-            -   tensorboard \--logdir "FoodHuntingLog"
+            -   `tensorboard \--logdir "FoodHuntingLog"`
 
-        -   Next, start a web browser and access [[http://localhost:6006/]{.underline}](http://localhost:6006/) to display Tensorboard. Fig. 4 shows how Tensorboard is displayed on the web browser, where camera images and parameter sequences are visualized.
+        -   Next, start a web browser and access http://localhost:6006/ to display Tensorboard. Fig. 4 shows how Tensorboard is displayed on the web browser, where camera images and parameter sequences are visualized.
 
 ![PyLIS_Manual2019Fig5](https://user-images.githubusercontent.com/11871187/69937747-e8f82480-151e-11ea-921a-ae22ae0d4a4b.png)
 
