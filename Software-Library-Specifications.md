@@ -105,7 +105,7 @@ and turns right with 1.0 to the left and -1.0 to the right.
 
         -   Robot. getCameraImage
 
--   API for getting sensory information
+-   APIs for getting sensory information
 
     -   Camera input API
 
@@ -113,13 +113,13 @@ and turns right with 1.0 to the left and -1.0 to the right.
 
         -   Robot.getObservation
 
-    -   API for getting absolute position/direction  
+    -   APIs for getting absolute position/direction  
 Acquires the absolute position and absolute direction of the robot.  
 The absolute direction is returned in quaternion, which can be converted to the Euler form with the getEulerFromQuaternion PyBullet API.
 
         -   Robot.getPositionAndOrientation
 
-    -   API for getting joint positions
+    -   APIs for getting joint positions
 
         -   HSR
 
@@ -157,7 +157,7 @@ The absolute direction is returned in quaternion, which can be converted to the 
 
                 -   R2D2.getGripperPosition
 
-    -   Collision detect API  
+    -   Collision detect APIs  
 Determines whether the robot collides (contacts) with another object.
 
         -   Robot.isContact
