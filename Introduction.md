@@ -1,6 +1,3 @@
-Introduction
-============
-
 PyLIS (Life in Silico with PyBullet) is a 3D simulation environment for
 research in human level artificial intelligence (HLAI) and artificial
 general intelligence (AGI)\[15\]\[4\]. PyLIS includes agent (robot)
@@ -31,9 +28,7 @@ PyLIS can also be used for research in social interaction with object
 manipulation/operation with more than one agent, including research in
 acquisition of language involving object expressions.
 
-![コンピューター, レゴ, 机, 室内 が含まれている画像
-自動的に生成された説明](media/image1.png){width="5.901388888888889in"
-height="3.0319444444444446in"}
+![PyLIS_Manual2019Fig1](https://user-images.githubusercontent.com/11871187/69933872-91a08700-1513-11ea-975e-e693a12937ca.png)
 
 Table of Contents
 =================
