@@ -28,8 +28,8 @@ Sample Environment
 
 -   Implemented classes
 
-    -   HSR (Its wheels and all its joints can be controlled with continuous values.  
-Learning requires much more time than the two other classes below.)
+    -   HSR (Learning with its wheels and all its joints can be controlled with continuous values  
+ requires much more time than the two other classes below.)
 
     -   HSRSimple (continuous action values for only wheels)
 
@@ -313,7 +313,8 @@ MLP model (MlpPolicy).
 
         -   Specifying twice the actual number of cores often provides optimal performance.
 
-        -   When rendering is present, the number of windows displayed is limited to one to reduce the load.   When there is no rendering, it is as specified by n\_cpu.
+        -   When rendering is present, the number of windows displayed is limited to one to reduce the load.   
+When there is no rendering, it is as specified by n\_cpu.
 
 -   evaluationAPI
 
