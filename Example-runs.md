@@ -1,6 +1,3 @@
-Example runs
-============
-
 The simplest run
 ----------------
 
