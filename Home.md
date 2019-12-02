@@ -35,7 +35,7 @@ Table of Contents
 
 **[[The Environment and Robot Models]]**
 
-**[Software Library Specifications](#software-library-specifications)**
+**[[Software Library Specifications]]**
 
 **[Deep reinforcement learning with PyLIS](#deep-reinforcement-learning-with-pylis)**
 
