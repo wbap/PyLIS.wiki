@@ -1,6 +1,5 @@
-This part describes a sample environment and a sample agent to perform
-deep reinforcement learning with the 3D simulation environment described
-in the previous part.  
+This part describes a sample environment with a sample agent to perform
+deep reinforcement learning.  
 The terms "environment", "agent", "observation,"
 "action," "reward" are used as those in the field of reinforcement
 learning.
