@@ -39,7 +39,7 @@ Table of Contents
 
 **[[Deep reinforcement learning with PyLIS]]**
 
-**[How to install](#how-to-install)**
+**[[How to install]]**
 
 **[Example runs](#example-runs)**
 
