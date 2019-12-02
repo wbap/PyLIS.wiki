@@ -33,7 +33,7 @@ acquisition of language involving object expressions.
 Table of Contents
 =================
 
-**[Environment](#pylis-life-in-silico-with-pybullet)**
+**[[The Environment and Robot Models]]**
 
 **[Robot Models](#robot-models)**
 
