@@ -41,8 +41,8 @@ Table of Contents
 
 **[[How to install]]**
 
-**[Example runs](#example-runs)**
+**[[Example runs]]**
 
-**[Available environments](#available-environments)**
+**[[Available environments]]**
 
-**[References](#references)**
+**[[References]]**
