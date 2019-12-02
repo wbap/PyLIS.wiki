@@ -190,9 +190,7 @@ For example, FoodHuntingHSR-v0 is without rendering and FoodHuntingHSRGUI-v0 is 
 
 -   When evaluating a learned model, use an environment with rendering to visually check the behavior of the robot.
 
-![コンピューター, レゴ, 机, 室内 が含まれている画像
-自動的に生成された説明](media/image1.png){width="5.901388888888889in"
-height="3.0319444444444446in"}
+![PyLIS_Manual2019Fig4](https://user-images.githubusercontent.com/11871187/69937720-d2ea6400-151e-11ea-8f93-03af808988e9.png)
 
 **Fig. 3:** Running model evaluation with rendering. The robot (center)
 is HSR, red spheres are true baits, red cubes are fake baits, the upper
@@ -291,8 +289,9 @@ MLP model (MlpPolicy).
 
         -   Next, start a web browser and access [[http://localhost:6006/]{.underline}](http://localhost:6006/) to display Tensorboard. Fig. 4 shows how Tensorboard is displayed on the web browser, where camera images and parameter sequences are visualized.
 
-![](media/image4.png){width="5.901388888888889in"
-height="4.115277777777778in"}**Fig.4**: Tensorboard on a Web browser
+![PyLIS_Manual2019Fig5](https://user-images.githubusercontent.com/11871187/69937747-e8f82480-151e-11ea-921a-ae22ae0d4a4b.png)
+
+**Fig.4**: Tensorboard on a Web browser
 
 ### Neural network model evaluation
 
