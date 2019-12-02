@@ -37,7 +37,7 @@ Table of Contents
 
 **[[Software Library Specifications]]**
 
-**[Deep reinforcement learning with PyLIS](#deep-reinforcement-learning-with-pylis)**
+**[[Deep reinforcement learning with PyLIS]]**
 
 **[How to install](#how-to-install)**
 
