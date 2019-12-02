@@ -53,7 +53,7 @@ Learning requires much more time than the two other classes below.)
 
     -   When the robot touches a bait, it earns reward 1 and the bait disappears.
 
-        -   Step API
+        -   Step APIs
 
             -   FoodHuntingEnv.step
 
@@ -111,7 +111,7 @@ The agent must seek baits while avoiding fake baits.
 
 -   Color image and depth image
 
-    -   Step API
+    -   Step APIs
 
         -   FoodHuntingEnv.step
 
@@ -121,7 +121,7 @@ The agent must seek baits while avoiding fake baits.
 
     -   Absolute position is a 3D data, absolute direction is a quaternion.
 
-    -   Step API
+    -   Step APIs
 
         -   FoodHuntingEnv.step
 
